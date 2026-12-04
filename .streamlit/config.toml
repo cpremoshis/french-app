@@ -1,0 +1,25 @@
+# Look and feel. Colors are set separately for light and dark so Streamlit keeps
+# its Light / Dark / "Use system setting" choice; options in [theme] itself apply
+# to both. A [theme] primaryColor on its own would replace that choice with a
+# single light-only custom theme.
+
+[theme]
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap, sans-serif"
+headingFont = "Fraunces:https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&display=swap, serif"
+baseRadius = "0.75rem"
+buttonRadius = "full"
+linkUnderline = false
+
+[theme.light]
+primaryColor = "#1c83e1"
+backgroundColor = "#f7f8fb"
+secondaryBackgroundColor = "#eaeef5"
+textColor = "#1b2333"
+borderColor = "#d9e0eb"
+
+[theme.dark]
+primaryColor = "#3d9df3"
+backgroundColor = "#0d1320"
+secondaryBackgroundColor = "#172033"
+textColor = "#e7ebf3"
+borderColor = "#27324a"
