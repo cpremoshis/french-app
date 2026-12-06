@@ -6,9 +6,9 @@ A Streamlit app for practicing French: flashcards, AI conversation (text and voi
 
 | Tool | What it does |
 |---|---|
-| Voice conversation | Speak with an AI tutor; it replies in French text and audio |
 | Vocab review | Flashcards for a topic's word list, with audio |
 | Sentences | Flashcards of example sentences for a topic, with audio |
+| Voice conversation | Speak with an AI tutor; it replies in French text and audio |
 | Conversation | Text chat with the tutor about the selected topic's themes |
 | Discuss the news | Pick a current France 24 story and discuss it by voice |
 

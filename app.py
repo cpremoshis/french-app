@@ -99,9 +99,9 @@ def newscasts() -> None:
 
 
 st.navigation([
-    st.Page(voice_conversation, title="Voice", icon=":material/mic:", url_path="voice", default=True),
-    st.Page(vocabulary, title="Vocabulary", icon=":material/style:", url_path="vocabulary"),
+    st.Page(vocabulary, title="Vocabulary", icon=":material/style:", url_path="vocabulary", default=True),
     st.Page(sentences, title="Sentences", icon=":material/format_quote:", url_path="sentences"),
+    st.Page(voice_conversation, title="Voice", icon=":material/mic:", url_path="voice"),
     st.Page(conversation, title="Conversation", icon=":material/forum:", url_path="conversation"),
     st.Page(discuss_news, title="News", icon=":material/newspaper:", url_path="news"),
     st.Page(newscasts, title="Newscasts", icon=":material/radio:", url_path="newscasts"),
