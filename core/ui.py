@@ -92,7 +92,8 @@ def flashcards(df: pd.DataFrame, folder: str, kind: str) -> None:
 
     audio_file = content.audio_path(folder, target)
     if audio_file.exists():
-        st.audio(str(audio_file), format="audio/mp3")
+        # Cards play on arrival; browsers may block it until the first click on the page.
+        st.audio(str(audio_file), format="audio/mp3", autoplay=True)
     elif st.button("Listen", icon=":material/volume_up:", key=f"{key}_listen", width="stretch"):
         # Fallback for a card added without running audio generation in admin.py
         with st.spinner("Generating audio…"):
